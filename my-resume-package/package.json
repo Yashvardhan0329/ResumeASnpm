@@ -1,0 +1,19 @@
+{
+  "name": "@yashvardhan0329/yashvardhan0329",
+  "version": "1.0.6",
+  "description": "Yashvardhan Singh's resume as an npm package",
+  "main": "cli.js",
+  "bin": "cli.js",
+  "scripts": {
+    "test": "node cli.js"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "portfolio",
+    "yashvardhan",
+    "java-developer"
+  ],
+  "author": "Yashvardhan Singh <syashvardhan0329@gmail.com>",
+  "license": "MIT"
+}
